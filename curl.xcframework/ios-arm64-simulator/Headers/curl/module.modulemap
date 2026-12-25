@@ -1,0 +1,5 @@
+module curl {
+    umbrella header "curl.h"
+    exclude header "stdcheaders.h"
+    export *
+}
